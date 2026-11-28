@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NGO Partners - SmartGrain AI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">🌾 SmartGrain <span>AI</span></a>
+      <button class="nav-toggle" aria-label="Open menu">☰</button>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="donate.html">Donate Food</a>
+        <a href="food.html">Find Food</a>
+        <a href="ngo.html">NGO Partners</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="impact.html">Impact</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container"><h1>NGO Partners</h1><p>Organizations that distribute surplus food to people in need</p></div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="note"><strong>Demo data:</strong> All NGOs in the directory below are fictional sample entries created for this prototype. Their phone numbers and emails are not real.</div>
+      <div class="toolbar">
+        <input type="text" id="ngoSearch" placeholder="🔍 Search NGO by name, location or focus">
+      </div>
+      <p class="result-count" id="ngoCount"></p>
+      <div class="grid" id="ngoGrid"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt">
+    <div class="container" style="max-width:700px">
+      <h2 class="section-title">Register Your NGO</h2>
+      <p class="section-sub">Send your details to join the partner directory. Requests are saved in this browser as "Pending".</p>
+      <div class="form-card">
+        <form id="ngoForm" novalidate>
+          <div class="form-group">
+            <label for="ngoName">NGO Name *</label>
+            <input type="text" id="ngoName" placeholder="Organization name">
+            <small class="error" id="ngoNameError"></small>
+          </div>
+          <div class="form-group">
+            <label for="ngoLocation">Location *</label>
+            <input type="text" id="ngoLocation" placeholder="City / area">
+            <small class="error" id="ngoLocationError"></small>
+          </div>
+          <div class="form-group">
+            <label for="ngoPerson">Contact Person *</label>
+            <input type="text" id="ngoPerson" placeholder="Full name">
+            <small class="error" id="ngoPersonError"></small>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="ngoEmail">Email *</label>
+              <input type="email" id="ngoEmail" placeholder="ngo@example.com">
+              <small class="error" id="ngoEmailError"></small>
+            </div>
+            <div class="form-group">
+              <label for="ngoPhone">Phone *</label>
+              <input type="text" id="ngoPhone" placeholder="10 digit number">
+              <small class="error" id="ngoPhoneError"></small>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit Registration</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>🌾 SmartGrain AI</h4><p>Smart Food Waste Reduction and Redistribution Platform. A hackathon prototype - all data stays in your browser.</p></div>
+        <div><h4>Quick Links</h4><ul><li><a href="../index.html">Home</a></li><li><a href="donate.html">Donate Food</a></li><li><a href="food.html">Find Food</a></li><li><a href="ngo.html">NGO Partners</a></li></ul></div>
+        <div><h4>More</h4><ul><li><a href="volunteer.html">Volunteer</a></li><li><a href="impact.html">Impact Dashboard</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© <span id="year">2026</span> SmartGrain AI. Built for a hackathon.</div>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+  <script src="../js/ngo.js"></script>
+</body>
+</html>
+  
