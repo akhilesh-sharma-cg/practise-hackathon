@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donate Food - SmartGrain AI</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">🌾 SmartGrain <span>AI</span></a>
+      <button class="nav-toggle" aria-label="Open menu">☰</button>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="donate.html">Donate Food</a>
+        <a href="food.html">Find Food</a>
+        <a href="ngo.html">NGO Partners</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="impact.html">Impact</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container"><h1>Donate Surplus Food</h1><p>List your extra food so NGOs and people in need can accept it</p></div>
+  </section>
+
+  <section class="section">
+    <div class="container two-col">
+      <div class="form-card">
+        <h2 style="color:var(--green-dark);margin-bottom:18px">Donation Details</h2>
+        <form id="donateForm" novalidate>
+          <div class="form-group">
+            <label for="foodName">Food Name *</label>
+            <input type="text" id="foodName" placeholder="e.g. Veg Biryani">
+            <small class="error" id="foodNameError"></small>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="quantity">Quantity *</label>
+              <input type="number" id="quantity" min="1" placeholder="e.g. 20">
+              <small class="error" id="quantityError"></small>
+            </div>
+            <div class="form-group">
+              <label for="unit">Unit</label>
+              <select id="unit">
+                <option value="servings">Servings</option>
+                <option value="kg">Kg</option>
+                <option value="packets">Packets</option>
+                <option value="litres">Litres</option>
+              </select>
+              <small class="error" id="unitError"></small>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="category">Food Category *</label>
+            <select id="category">
+              <option value="">-- Select category --</option>
+              <option>Cooked Meals</option>
+              <option>Bakery</option>
+              <option>Fruits &amp; Vegetables</option>
+              <option>Packaged Food</option>
+              <option>Dairy</option>
+              <option>Other</option>
+            </select>
+            <small class="error" id="categoryError"></small>
+          </div>
+          <div class="form-group">
+            <label for="location">Pickup Location *</label>
+            <input type="text" id="location" placeholder="Area, city">
+            <small class="error" id="locationError"></small>
+          </div>
+          <div class="form-group">
+            <label for="pickupTime">Pickup Time *</label>
+            <input type="datetime-local" id="pickupTime">
+            <small class="error" id="pickupTimeError"></small>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="donorName">Donor Name *</label>
+              <input type="text" id="donorName" placeholder="Restaurant / person name">
+              <small class="error" id="donorNameError"></small>
+            </div>
+            <div class="form-group">
+              <label for="contact">Donor Contact *</label>
+              <input type="text" id="contact" placeholder="Phone or email">
+              <small class="error" id="contactError"></small>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit Donation</button>
+        </form>
+        <div id="successBox" class="success-box hidden">
+          ✅ Donation saved! It is now visible on the <a href="food.html">Find Food</a> page and counted on the <a href="impact.html">Impact Dashboard</a>.
+        </div>
+      </div>
+
+      <div>
+        <div class="card" style="margin-bottom:20px">
+          <h3>📝 Tips for Donors</h3>
+          <p>• Donate only fresh, safe-to-eat food.<br>• Mention the correct quantity.<br>• Choose a pickup time when someone is available.<br>• Keep your phone reachable.</p>
+        </div>
+        <div class="note info">Your donor contact is shown to the accepting person only after the donation is accepted.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>🌾 SmartGrain AI</h4><p>Smart Food Waste Reduction and Redistribution Platform. A hackathon prototype - all data stays in your browser.</p></div>
+        <div><h4>Quick Links</h4><ul><li><a href="../index.html">Home</a></li><li><a href="donate.html">Donate Food</a></li><li><a href="food.html">Find Food</a></li><li><a href="ngo.html">NGO Partners</a></li></ul></div>
+        <div><h4>More</h4><ul><li><a href="volunteer.html">Volunteer</a></li><li><a href="impact.html">Impact Dashboard</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© <span id="year">2026</span> SmartGrain AI. Built for a hackathon.</div>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+  <script src="../js/donate.js"></script>
+</body>
+</html>
