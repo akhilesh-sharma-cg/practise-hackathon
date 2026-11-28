@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - SmartGrain AI</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand">🌾 SmartGrain <span>AI</span></a>
+      <button class="nav-toggle" aria-label="Open menu">☰</button>
+      <nav class="nav-links">
+        <a href="../index.html">Home</a>
+        <a href="donate.html">Donate Food</a>
+        <a href="food.html">Find Food</a>
+        <a href="ngo.html">NGO Partners</a>
+        <a href="volunteer.html">Volunteer</a>
+        <a href="impact.html">Impact</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-header">
+    <div class="container"><h1>Contact Us</h1><p>Questions, feedback or ideas? Send us a message</p></div>
+  </section>
+
+  <section class="section">
+    <div class="container two-col">
+      <div class="form-card">
+        <h2 style="color:var(--green-dark);margin-bottom:18px">Send a Message</h2>
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Your Name *</label>
+            <input type="text" id="name" placeholder="Full name">
+            <small class="error" id="nameError"></small>
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" placeholder="you@example.com">
+            <small class="error" id="emailError"></small>
+          </div>
+          <div class="form-group">
+            <label for="message">Message *</label>
+            <textarea id="message" placeholder="Write your message (at least 10 characters)"></textarea>
+            <small class="error" id="messageError"></small>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+        <div id="successBox" class="success-box hidden">✅ Thank you! Your message was saved in this browser's LocalStorage.</div>
+      </div>
+
+      <div>
+        <div class="card">
+          <h3>📬 Project Contact (Demo)</h3>
+          <p>Email: hello@smartgrain.example<br>Phone: +91 00000 00000<br>Location: Your city, India</p>
+          <p style="margin-top:10px"><strong>Demo details</strong> - replace with your team's real contact before the final presentation.</p>
+        </div>
+        <div class="note info">Messages are only saved in your browser. They are not sent to any server.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><h4>🌾 SmartGrain AI</h4><p>Smart Food Waste Reduction and Redistribution Platform. A hackathon prototype - all data stays in your browser.</p></div>
+        <div><h4>Quick Links</h4><ul><li><a href="../index.html">Home</a></li><li><a href="donate.html">Donate Food</a></li><li><a href="food.html">Find Food</a></li><li><a href="ngo.html">NGO Partners</a></li></ul></div>
+        <div><h4>More</h4><ul><li><a href="volunteer.html">Volunteer</a></li><li><a href="impact.html">Impact Dashboard</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">© <span id="year">2026</span> SmartGrain AI. Built for a hackathon.</div>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+  <script src="../js/contact.js"></script>
+</body>
+</html>
